@@ -8,8 +8,8 @@ source:
       contributed: false
       exclude:
         - backup
-      includeorgs:
-        - UserHarbor
+      # includeorgs:
+      #   - UserHarbor
 
 destination:
   gitlab:
