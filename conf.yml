@@ -1,7 +1,7 @@
 source:
   github:
     - token: GITHUB_TOKEN
-      user: SpaceShaman
+      # user: SpaceShaman
       wiki: true
       gists: true
       starred: false
