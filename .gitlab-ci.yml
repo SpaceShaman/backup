@@ -9,11 +9,21 @@ github-backup:
     entrypoint: [ "" ]
 
   script:
-    - test -n "$GITHUB_TOKEN" || { echo "Brak GITHUB_TOKEN"; exit 1; }
-    - test -n "$GITLAB_TOKEN" || { echo "Brak GITLAB_TOKEN"; exit 1; }
-    - echo "GITHUB_TOKEN length: ${#GITHUB_TOKEN}"
-    - echo "GITLAB_TOKEN length: ${#GITLAB_TOKEN}"
-    - /gickup/gickup "$CI_PROJECT_DIR/conf.yml"
+    - |
+      test -n "$GITHUB_TOKEN" || {
+        echo "Brak GITHUB_TOKEN"
+        exit 1
+      }
+
+      test -n "$GITLAB_TOKEN" || {
+        echo "Brak GITLAB_TOKEN"
+        exit 1
+      }
+
+      echo "GITHUB_TOKEN length: ${#GITHUB_TOKEN}"
+      echo "GITLAB_TOKEN length: ${#GITLAB_TOKEN}"
+
+      /gickup/gickup "$CI_PROJECT_DIR/conf.yml"
 
   rules:
     - if: '$CI_PIPELINE_SOURCE == "schedule"'
