@@ -7,7 +7,9 @@ source:
       starred: false
       contributed: false
       exclude:
-        - github-backup
+        - backup
+      includeorgs:
+        - UserHarbor
 
 destination:
   gitlab:
@@ -18,7 +20,7 @@ destination:
       visibility:
         repositories: private
 
-      # GitLab będzie dokładną kopią GitHuba.
+      # GitLab will be an exact copy of GitHub.
       force: true
 
       mirror:
