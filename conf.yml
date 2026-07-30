@@ -2,12 +2,12 @@ source:
   github:
     - token: GITHUB_TOKEN
       wiki: true
-      gists: true
+      gists: false
       starred: false
       contributed: false
     - user: UserHarbor
       wiki: true
-      gists: true
+      gists: false
       starred: false
       contributed: false
 

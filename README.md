@@ -2,7 +2,7 @@
 
 Mirrors GitHub repositories to GitLab with [Gickup](https://github.com/cooperspencer/gickup) and GitLab CI.
 
-The current configuration backs up repositories, wikis, and gists. Pipelines can be started manually or from a GitLab schedule.
+The current configuration backs up repositories and wikis. Pipelines can be started manually or from a GitLab schedule.
 
 ## Setup
 
@@ -22,7 +22,6 @@ Use the following settings:
 - **Resource owner:** the account whose repositories will be backed up.
 - **Repository access:** all repositories, or select the repositories you need.
 - **Repository permissions → Contents:** Read-only.
-- **Account permissions → Gists:** Read-only, while `gists: true` is enabled.
 
 Set an expiration date, generate the token, and copy it immediately. Access to organization repositories may require approval from an organization owner.
 
