@@ -1,12 +1,10 @@
 source:
   github:
-    # - token: GITHUB_TOKEN
-    #   wiki: true
-    #   gists: true
-    #   starred: false
-    #   contributed: false
-    #   exclude:
-    #     - backup
+    - token: GITHUB_TOKEN
+      wiki: true
+      gists: true
+      starred: false
+      contributed: false
     - user: UserHarbor
       wiki: true
       gists: true
