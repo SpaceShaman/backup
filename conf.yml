@@ -1,14 +1,13 @@
 source:
   github:
     - token: GITHUB_TOKEN
+      user: SpaceShaman
       wiki: true
       gists: true
       starred: false
       contributed: false
       exclude:
         - github-backup
-      includeorgs:
-        - UserHarbor
 
 destination:
   gitlab:
