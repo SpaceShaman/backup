@@ -1,0 +1,16 @@
+stages:
+  - backup
+
+github-backup:
+  stage: backup
+
+  image:
+    name: ghcr.io/cooperspencer/gickup:0.10.45@sha256:b4a84f04163099d9f41c648e78a8402d8e6dfe1ece07ccdb3d439543aec5f378
+    entrypoint: [ "" ]
+
+  script:
+    - /gickup/gickup "$CI_PROJECT_DIR/conf.yml"
+
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "schedule"'
+    - if: '$CI_PIPELINE_SOURCE == "web"'

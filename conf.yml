@@ -1,0 +1,26 @@
+source:
+  github:
+    - token: GITHUB_TOKEN
+      wiki: true
+      gists: true
+      starred: false
+      contributed: false
+      exclude:
+        - github-backup
+      includeorgs:
+        - UserHarbor
+
+destination:
+  gitlab:
+    - token: GITLAB_TOKEN
+      url: https://gitlab.com
+      user: SpaceShaman
+
+      visibility:
+        repositories: private
+
+      # GitLab będzie dokładną kopią GitHuba.
+      force: true
+
+      mirror:
+        enabled: true
